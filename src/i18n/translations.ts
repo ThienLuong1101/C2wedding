@@ -41,6 +41,7 @@ type Dictionary = {
     dressLabel: string;
     timeValue: string;
     timeSub: string;
+    cocktail: string;
     dressValue: string;
     dressSub: string;
     map: string;
@@ -129,6 +130,7 @@ export const translations: Record<Lang, Dictionary> = {
       dressLabel: "Dress code",
       timeValue: "7:00 PM — Thursday, 24.12.2026",
       timeSub: "Christmas Eve",
+      cocktail: "Cocktail hour 5:30 – 7:00 PM",
       dressValue: "Formal & Good Vibes",
       dressSub: "Soft tones are welcome — pastel, blush, sage",
       map: "View on map ↗",
@@ -215,6 +217,7 @@ export const translations: Record<Lang, Dictionary> = {
       dressLabel: "Trang phục — Lịch sự & Tinh tế",
       timeValue: "19:00 — Thứ Năm, 24.12.2026",
       timeSub: "Đêm Giáng Sinh",
+      cocktail: "Tiệc cocktail 17:30 – 19:00",
       dressValue: "Lịch sự & Vui vẻ",
       dressSub: "Sắc pastel, hồng nhạt, xanh sage rất được chào đón",
       map: "Xem bản đồ ↗",
@@ -301,6 +304,7 @@ export const translations: Record<Lang, Dictionary> = {
       dressLabel: "着装要求",
       timeValue: "晚上7:00 — 2026年12月24日 星期四",
       timeSub: "圣诞夜",
+      cocktail: "鸡尾酒会 下午5:30 – 晚上7:00",
       dressValue: "正式着装，轻松愉悦",
       dressSub: "欢迎柔和色调 — 粉彩、腮红粉、鼠尾草绿",
       map: "查看地图 ↗",

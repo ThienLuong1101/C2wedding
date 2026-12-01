@@ -21,6 +21,7 @@ export default function Details() {
       label: t.details.timeLabel,
       value: t.details.timeValue,
       sub: t.details.timeSub,
+      note: t.details.cocktail,
     },
     {
       label: t.details.dressLabel,
@@ -74,6 +75,11 @@ export default function Details() {
                 <p className="font-serif-display mt-2 text-sm leading-relaxed text-[var(--ink-soft)] sm:text-base">
                   {row.sub}
                 </p>
+                {row.note && (
+                  <p className="font-serif-display mt-2 text-sm italic leading-relaxed text-[var(--rose-deep)] sm:text-base">
+                    {row.note}
+                  </p>
+                )}
                 {row.link && (
                   <a
                     href={row.link.href}
