@@ -20,8 +20,8 @@ export default function Details() {
     {
       label: t.details.timeLabel,
       value: t.details.timeValue,
-      sub: t.details.timeSub,
-      note: t.details.cocktail,
+      lines: [t.details.canapes, t.details.reception],
+      note: t.details.timeNote,
     },
     {
       label: t.details.dressLabel,
@@ -72,11 +72,21 @@ export default function Details() {
                 <p className="font-serif-display mt-3 text-xl font-medium leading-snug text-[var(--ink)] sm:text-2xl">
                   {row.value}
                 </p>
-                <p className="font-serif-display mt-2 text-sm leading-relaxed text-[var(--ink-soft)] sm:text-base">
-                  {row.sub}
-                </p>
+                {row.sub && (
+                  <p className="font-serif-display mt-2 text-sm leading-relaxed text-[var(--ink-soft)] sm:text-base">
+                    {row.sub}
+                  </p>
+                )}
+                {row.lines?.map((line) => (
+                  <p
+                    key={line}
+                    className="font-serif-display mt-2 text-sm leading-relaxed text-[var(--ink-soft)] sm:text-base"
+                  >
+                    {line}
+                  </p>
+                ))}
                 {row.note && (
-                  <p className="font-serif-display mt-2 text-sm italic leading-relaxed text-[var(--rose-deep)] sm:text-base">
+                  <p className="font-serif-display mt-3 text-xs italic leading-relaxed text-[var(--ink-soft)] sm:text-sm">
                     {row.note}
                   </p>
                 )}

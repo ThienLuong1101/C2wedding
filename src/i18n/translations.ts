@@ -40,8 +40,9 @@ type Dictionary = {
     timeLabel: string;
     dressLabel: string;
     timeValue: string;
-    timeSub: string;
-    cocktail: string;
+    canapes: string;
+    reception: string;
+    timeNote: string;
     dressValue: string;
     dressSub: string;
     map: string;
@@ -128,9 +129,10 @@ export const translations: Record<Lang, Dictionary> = {
       venueLabel: "The wedding ceremony will be held at",
       timeLabel: "Time",
       dressLabel: "Dress code",
-      timeValue: "7:00 PM — Thursday, 24.12.2026",
-      timeSub: "Christmas Eve",
-      cocktail: "Cocktail hour 5:30 – 7:00 PM",
+      timeValue: "Thursday, 24/12/2026",
+      canapes: "Canapé and Drinks Hour: 5:30 - 7:00PM",
+      reception: "Wedding Reception: 7:00PM",
+      timeNote: "(Updated December 1st, all times in Malaysia Time)",
       dressValue: "Formal & Good Vibes",
       dressSub: "Soft tones are welcome — pastel, blush, sage",
       map: "View on map ↗",
@@ -215,9 +217,10 @@ export const translations: Record<Lang, Dictionary> = {
       venueLabel: "Hôn lễ sẽ được cử hành tại",
       timeLabel: "Thời gian",
       dressLabel: "Trang phục — Lịch sự & Tinh tế",
-      timeValue: "19:00 — Thứ Năm, 24.12.2026",
-      timeSub: "Đêm Giáng Sinh",
-      cocktail: "Tiệc cocktail 17:30 – 19:00",
+      timeValue: "Thứ Năm, 24/12/2026",
+      canapes: "Tiệc nhẹ & Đồ uống: 17:30 - 19:00",
+      reception: "Tiệc cưới: 19:00",
+      timeNote: "(Cập nhật ngày 1/12, tất cả thời gian theo giờ Malaysia)",
       dressValue: "Lịch sự & Vui vẻ",
       dressSub: "Sắc pastel, hồng nhạt, xanh sage rất được chào đón",
       map: "Xem bản đồ ↗",
@@ -302,9 +305,10 @@ export const translations: Record<Lang, Dictionary> = {
       venueLabel: "婚礼将于以下地点举行",
       timeLabel: "时间",
       dressLabel: "着装要求",
-      timeValue: "晚上7:00 — 2026年12月24日 星期四",
-      timeSub: "圣诞夜",
-      cocktail: "鸡尾酒会 下午5:30 – 晚上7:00",
+      timeValue: "星期四，2026年12月24日",
+      canapes: "小食与饮品时间：下午5:30 - 晚上7:00",
+      reception: "婚宴：晚上7:00",
+      timeNote: "（12月1日更新，所有时间均为马来西亚时间）",
       dressValue: "正式着装，轻松愉悦",
       dressSub: "欢迎柔和色调 — 粉彩、腮红粉、鼠尾草绿",
       map: "查看地图 ↗",
